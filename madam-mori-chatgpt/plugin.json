@@ -4,7 +4,7 @@
   "version": "0.4.7",
   "description": "Keep your projects, decisions and preferences connected across supported AI tools.",
   "author": {
-    "name": "AXETEXA PTE LTD",
+    "name": "Mori Research Private Limited",
     "url": "https://www.mdmori.com"
   },
   "homepage": "https://www.mdmori.com/connect/memory",
@@ -15,7 +15,7 @@
         "displayName": "Madam Mori",
         "shortDescription": "Memory across your AI tools",
         "longDescription": "Keep your projects, decisions and preferences connected across supported AI tools. Includes guided setup, memory recall and reconnection skills. Saves require your explicit request. Automatic skill selection depends on the host.",
-        "developerName": "AXETEXA PTE LTD",
+        "developerName": "Mori Research Private Limited",
         "category": "Productivity",
         "capabilities": [
           "Read",

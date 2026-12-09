@@ -1,6 +1,6 @@
 # Madam Mori
 
-Memory across your AI tools. Published by **AXETEXA PTE LTD**.
+Memory across your AI tools. Published by **Mori Research Private Limited**.
 
 **Current release: 0.4.7** · [Install and connect](https://www.mdmori.com/connect/memory) · [Releases](https://github.com/tcjsean/madam-mori/releases)
 
